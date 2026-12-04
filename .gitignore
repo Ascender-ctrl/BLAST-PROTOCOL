@@ -1,10 +1,13 @@
-*.0
+*.o
 *.out
 sender
 receiver
 garbler_test
 *.bin
 *.dat
+*.csv
 test_output/
 .vscode/
 *.dSYM/
+__pycache__/
+.DS_Store
