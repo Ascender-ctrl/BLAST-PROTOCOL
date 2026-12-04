@@ -10,3 +10,7 @@ receiver: receiver.c garbler.c protocol.h garbler.h
 
 clean:
 	rm -f sender receiver *.o
+
+test: all
+	bash tests/correctness.sh
+	python3 tests/closing_timer_test.py

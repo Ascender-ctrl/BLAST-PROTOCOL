@@ -92,8 +92,8 @@ def records_of(data, rs, m, blast):
 
 
 def send_records(sess, blast, recs):
-    for i in range(0, len(recs), 16):
-        sess.send(data_pkt(blast, recs[i:i + 16]))
+    for i in range(0, len(recs), 8):
+        sess.send(data_pkt(blast, recs[i:i + 8]))
         time.sleep(0.0005)
 
 
